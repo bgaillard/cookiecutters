@@ -12,11 +12,11 @@ readme = "README.md"
 # @see https://iscinumpy.dev/post/bound-version-constraints/
 requires-python = ">=3.14,<4.0"
 dependencies = [
-    "fastapi>=0.165.0",
-    "pydantic-settings>=2.16.3",
+    "fastapi>=0.165.1",
+    "pydantic-settings>=2.16.4",
     "python-dotenv>=1.2.4",
     "structlog>=26.1.0",
-    "uvicorn[standard]>=0.54.0",
+    "uvicorn[standard]>=0.55.0",
 ]
 [dependency-groups]
 dev = [
